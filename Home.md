@@ -21,6 +21,7 @@ The boilerplate codes here have been used from [The-Ragasirtahk-Blog](https://gi
 
 ## Setup for Yourself
 My friend [Sagar Khatri](https://github.com/ragasirtahk) has created a guide explaining how someone can create a blog like his and mine using Hugo and Netlify CMS. You can view it [here](https://www.ragasirtahk.tk/2018/01/setting-up-netlify-cms-on-hugo/).
+
 You can also read the Wiki : How to Set-up Netlify CMS on Hugo
 
 
